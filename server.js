@@ -1,8 +1,7 @@
 
 import express from "express";
 import cors from "cors";
-import { WebcastPushConnection } from "tiktok-live-connector";
-
+import { WebcastPushConnection } from "tiktok-live-connector/legacy";
 const app = express();
 app.use(cors());
 app.use(express.json());
